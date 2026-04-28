@@ -41,6 +41,7 @@ class _BackgroundColorPageState extends State<BackgroundColorPage> {
   Widget build(BuildContext context) {
     return GestureDetector(
       onTap: _changeColor,
+      behavior: HitTestBehavior.opaque,
       child: Scaffold(
         appBar: AppBar(
           backgroundColor: Theme.of(context).colorScheme.inversePrimary,
