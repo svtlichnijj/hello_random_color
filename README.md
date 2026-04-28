@@ -1,16 +1,39 @@
-# hello_random_color
+# Hello Random Color App
 
-A new Flutter project.
+A simple Flutter application that displays **"Hello there"** in the center of the screen and changes the background color to a randomly generated RGB color on tap.
+
+## Features
+
+* Tap anywhere on the screen to generate a new random color
+* Full RGB range support (16777216 colors)
+* Clean and minimal UI
+* No external libraries are used for color generation
+* Static code analysis with `solid_lints`
+
+## Tech Stack
+
+* Flutter
+* Dart
 
 ## Getting Started
 
-This project is a starting point for a Flutter application.
+```bash
+flutter pub get
+flutter run
+```
 
-A few resources to get you started if this is your first Flutter project:
+To run the analysis, use
+```bash
+flutter analyze
+```
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+## Code Quality
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+* Follows Clean Code principles
+* Uses `solid_lints` for static analysis
+
+## Notes
+
+* Random color is generated using `Random.nextInt(256)` for each RGB channel 
+* Or fully `Random.nextInt(16777216)` with opacity support
+* The entire screen is tappable for better UX

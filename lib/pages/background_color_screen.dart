@@ -40,11 +40,12 @@ class _BackgroundColorPageState extends State<BackgroundColorPage> {
   }
 
   String _toHex(Color color) {
-    return '#${color.alpha.toRadixString(16).toUpperCase()}${color.value.toRadixString(16).substring(2).toUpperCase()}';
+    return '#${color.alpha.toRadixString(16).toUpperCase()}'
+        '${color.value.toRadixString(16).substring(2).toUpperCase()}';
   }
 
   String _toARGB(Color color) {
-    return 'ARGB: ${color.alpha}, ${color.red}, ${color.green}, ${color.blue}, ';
+    return 'ARGB: ${color.alpha}, ${color.red}, ${color.green}, ${color.blue}';
   }
 
   Color _getTextColor(Color bgColor) {
